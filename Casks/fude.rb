@@ -1,7 +1,7 @@
 cask "fude" do
   on_arm do
-    version "0.2.6,87"
-    sha256 "950332473fc6b895b12b280e5eb89f409ca8c85e9ae14b595f1d953a0847744b"
+    version "0.2.7,88"
+    sha256 "332159b37c19b8aa7f5ca010eab5784fefeae1d01a5301b1e3041151b6e39f3f"
 
     url "https://github.com/manaty226/homebrew-tap/releases/download/v#{version.csv.first}/Fude-#{version.csv.first}-#{version.csv.second}-macos-arm64.zip"
 
